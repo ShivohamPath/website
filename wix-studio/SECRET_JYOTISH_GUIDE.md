@@ -43,8 +43,8 @@ Copy with the **Copy raw file** button and paste with Ctrl+V / Cmd+V.
    nothing else in it.
 2. Add → Embed Code → **Embed HTML** (Code). Paste the whole of
    `embeds/secret-jyotish-v2.html` and click Update.
-3. Size, Desktop view: **980px wide, X = 0, height 8600px** (used on the live site; content needs 8530).
-4. Size, Mobile view: **320px wide, X = 0, height 13350px** (used on the live site; content needs 13302).
+3. Size, Desktop view: **980px wide, X = 0, height 8670px** (used on the live site; content needs about 8595).
+4. Size, Mobile view: **320px wide, X = 0, height 13470px** (used on the live site; content needs about 13416).
 5. Make the strip exactly as tall as the embed, so there's no gap above
    the footer.
 
@@ -119,7 +119,7 @@ the page looks like a box in the middle.
    Jyotish page, and on any other page where you see a lighter or
    different colour beside the 980px content.
 3. Re-paste the latest `embeds/secret-jyotish-v2.html` (its edges now
-   blend into `#0a0a0f`). Heights: 8600 desktop and 13350 mobile (raised from 8500 and 12950 when the Enrol buttons for every price were added). Raise the section before the embed: the editor caps the embed at the bottom of the footer.
+   blend into `#0a0a0f`). Heights: 8670 desktop and 13470 mobile (raised from 8600 and 13350 when the "please pay by card" lines were added). Raise the section before the embed: the editor caps the embed at the bottom of the footer.
 4. The other page files were also updated so their edges blend in
    (`readings-v2`, `footer-v2`, `about-v2`, `courses-v2`, `jyotish-v2`,
    `swbh-v2`, `karmic-knots-v2`). Re-paste each one when you next work
